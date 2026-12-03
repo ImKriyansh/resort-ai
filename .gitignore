@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RE:SORT generated data
+*.db
+data/*
+!data/.gitkeep
